@@ -1,0 +1,12 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+sqlmodel==0.0.22
+python-multipart==0.0.19
+python-dotenv==1.0.1
+sib-api-v3-sdk==7.6.0
+twilio==9.3.5
+google-generativeai==0.8.3
+requests==2.32.3
+reportlab==5.0.0
+apscheduler==3.10.4
+psycopg2-binary==2.9.9
